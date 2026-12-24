@@ -114,7 +114,7 @@
 
     /* -------- Layout -------- */
     .page {
-      max-width: 1180px;
+      max-width: 1440px;
       margin: 0 auto;
       padding: 14px;
     }
@@ -147,7 +147,7 @@
       color: #fff;
       font-weight: 700;
       font-size: 13px;
-      letter-spacing: 0.04em;
+      
     }
     .brand h1 {
       margin: 0;
@@ -271,8 +271,8 @@
     .kpi-card .label {
       font-size: 12px;
       color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
+      text-transform: none;
+      
     }
     .kpi-card .value {
       font-size: 1.6rem;
@@ -335,8 +335,8 @@
       font-weight: 600;
       color: var(--text-muted);
       font-size: 12px;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
+      text-transform: none;
+      
       background: var(--surface-2);
       position: sticky;
       top: 0;
@@ -425,7 +425,6 @@
       background: linear-gradient(180deg,
         var(--surface) 0%, var(--surface-2) 100%);
       border: 1px solid var(--border);
-      border-left: 6px solid var(--danger);
       box-shadow: var(--shadow);
     }
     .priority-strip .ps-head {
@@ -457,7 +456,6 @@
     .priority-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-left: 4px solid var(--danger);
       border-radius: 8px;
       padding: 12px 12px 12px 14px;
       display: flex;
@@ -465,8 +463,6 @@
       gap: 6px;
       min-width: 0;
     }
-    .priority-card.is-protect { border-left-color: var(--good); }
-    .priority-card.is-monitor { border-left-color: var(--warn); }
     .priority-card .pc-head {
       display: flex;
       gap: 8px;
@@ -517,8 +513,8 @@
     /* -------- Priority pills with shape (color-blind friendly) -------- */
     .pill.priority {
       font-weight: 700;
-      letter-spacing: 0.02em;
-      text-transform: uppercase;
+      
+      text-transform: none;
       padding: 3px 9px;
     }
     .pill.priority::before {
@@ -534,7 +530,6 @@
     }
     .pill.priority.is-high::before {
       /* Triangle = high priority (shape, not just color) */
-      border-left: 5px solid transparent;
       border-right: 5px solid transparent;
       border-bottom: 8px solid var(--danger);
     }
@@ -576,12 +571,7 @@
 
     /* -------- Action callout block on each campaign/ad-group item -------- */
     .item.has-priority {
-      border-left: 4px solid var(--border);
     }
-    .item.has-priority.is-high { border-left-color: var(--danger); }
-    .item.has-priority.is-monitor { border-left-color: var(--warn); }
-    .item.has-priority.is-protect { border-left-color: var(--good); }
-    .item.has-priority.is-low { border-left-color: var(--text-muted); }
     .action-callout {
       margin-top: 8px;
       padding: 10px 12px;
@@ -590,10 +580,10 @@
       border: 1px solid var(--border);
     }
     .action-callout .ac-label {
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
+      text-transform: none;
+      
       color: var(--text-muted);
       margin-bottom: 2px;
     }
@@ -630,7 +620,6 @@
     .action-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-left: 6px solid var(--text-muted);
       border-radius: var(--radius);
       padding: 12px 14px;
       box-shadow: var(--shadow);
@@ -639,9 +628,6 @@
       gap: 8px;
       min-width: 0;
     }
-    .action-card.is-p0 { border-left-color: var(--danger); }
-    .action-card.is-p1 { border-left-color: var(--warn); }
-    .action-card.is-p2 { border-left-color: var(--accent); }
     .action-card .ac-head {
       display: flex;
       align-items: center;
@@ -649,9 +635,9 @@
       flex-wrap: wrap;
     }
     .action-card .ac-priority {
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 800;
-      letter-spacing: 0.06em;
+      
       padding: 3px 8px;
       border-radius: 4px;
       background: var(--surface-2);
@@ -686,10 +672,10 @@
       line-height: 1.3;
     }
     .action-card .ac-section-label {
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
+      text-transform: none;
+      
       color: var(--text-muted);
       margin-top: 2px;
     }
@@ -738,8 +724,8 @@
       cursor: pointer;
       font-size: 12.5px;
       font-weight: 700;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
+      
+      text-transform: none;
       color: var(--text-muted);
       list-style: none;
       display: inline-flex;
@@ -772,10 +758,10 @@
       padding: 8px 10px;
     }
     .action-card .ac-spec-label {
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
+      
+      text-transform: none;
       color: var(--text-muted);
       margin-bottom: 4px;
     }
@@ -799,7 +785,7 @@
     }
     .action-card .ac-spec-tracker {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 11.5px;
+      font-size: 12px;
       word-break: break-word;
     }
     .action-card .ac-spec-keep {
@@ -818,9 +804,6 @@
       padding: 10px 12px;
       margin-top: 10px;
     }
-    .action-card.is-p0 .ac-short { border-left: 3px solid var(--danger); }
-    .action-card.is-p1 .ac-short { border-left: 3px solid var(--warn); }
-    .action-card.is-p2 .ac-short { border-left: 3px solid var(--accent); }
     .action-card .ac-short-head {
       display: flex;
       flex-wrap: wrap;
@@ -829,10 +812,10 @@
       margin-bottom: 6px;
     }
     .action-card .ac-short-tag {
-      font-size: 10.5px;
+      font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
+      
+      text-transform: none;
       color: var(--text-muted);
     }
     .action-card .ac-short-headline {
@@ -850,10 +833,10 @@
       display: contents;
     }
     .action-card .ac-short-label {
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
+      
+      text-transform: none;
       color: var(--text-muted);
       padding-top: 2px;
     }
@@ -877,7 +860,6 @@
     .pb-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-left: 6px solid var(--text-muted);
       border-radius: var(--radius);
       padding: 10px 12px;
       box-shadow: var(--shadow);
@@ -885,9 +867,6 @@
       flex-direction: column;
       gap: 4px;
     }
-    .pb-card.is-p0 { border-left-color: var(--danger); }
-    .pb-card.is-p1 { border-left-color: var(--warn); }
-    .pb-card.is-p2 { border-left-color: var(--accent); }
     .pb-card .pb-head {
       display: flex;
       align-items: center;
@@ -896,9 +875,9 @@
       margin-bottom: 2px;
     }
     .pb-card .pb-tag {
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 800;
-      letter-spacing: 0.06em;
+      
       padding: 2px 7px;
       border-radius: 4px;
       background: var(--surface-2);
@@ -935,9 +914,9 @@
     .pb-card .pb-row-label {
       color: var(--text-muted);
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      font-size: 10.5px;
+      text-transform: none;
+      
+      font-size: 12px;
       padding-top: 1px;
     }
     .pb-card .pb-row-value {
@@ -977,7 +956,6 @@
       background: linear-gradient(180deg,
         var(--surface) 0%, var(--surface-2) 100%);
       border: 1px solid var(--border);
-      border-left: 6px solid var(--accent);
       box-shadow: var(--shadow);
     }
     .paid-summary .ps-head {
@@ -1016,10 +994,10 @@
       min-width: 0;
     }
     .ps-stat .ps-stat-label {
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
+      text-transform: none;
+      
       color: var(--text-muted);
     }
     .ps-stat .ps-stat-value {
@@ -1059,7 +1037,7 @@
       border: 1px solid var(--border);
       border-radius: 999px;
       padding: 4px 10px;
-      font-size: 11.5px;
+      font-size: 12px;
       color: var(--text);
       font-variant-numeric: tabular-nums;
     }
@@ -1071,9 +1049,9 @@
       gap: 4px;
       padding: 2px 8px;
       border-radius: 999px;
-      font-size: 11.5px;
+      font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.02em;
+      
       font-variant-numeric: tabular-nums;
       border: 1px solid var(--border);
       background: var(--surface-2);
@@ -1085,7 +1063,7 @@
     .delta-chip.flat { background: var(--surface-2); border-color: var(--border); color: var(--text-muted); }
     .delta-chip.up-bad { background: var(--danger-weak); border-color: var(--danger); color: var(--danger); }
     .delta-chip.down-good { background: var(--good-weak); border-color: var(--good); color: var(--good); }
-    .delta-chip .delta-arrow { font-size: 11px; line-height: 1; }
+    .delta-chip .delta-arrow { font-size: 12px; line-height: 1; }
     .delta-grid { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
 
     /* Top 5 things to fix - high-priority strip */
@@ -1098,15 +1076,12 @@
     .top5-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-left: 6px solid var(--danger);
       border-radius: 10px;
       padding: 12px 14px;
       display: flex;
       flex-direction: column;
       gap: 6px;
     }
-    .top5-card.is-monitor { border-left-color: var(--warn); }
-    .top5-card.is-protect { border-left-color: var(--good); }
     .top5-card .t5-rank {
       display: inline-flex;
       align-items: center;
@@ -1132,7 +1107,7 @@
       color: #fff;
       font-weight: 700;
       font-size: 12px;
-      letter-spacing: 0.02em;
+      
     }
     .top5-card.is-monitor .t5-sev { background: var(--warn); }
     .top5-card.is-protect .t5-sev { background: var(--good); }
@@ -1173,10 +1148,10 @@
       vertical-align: top;
     }
     .bench-table th {
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
+      text-transform: none;
+      
       color: var(--text-muted);
       white-space: nowrap;
     }
@@ -1184,14 +1159,14 @@
     .bench-status {
       display: inline-block;
       padding: 2px 8px;
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.04em;
+      
       border-radius: 999px;
       border: 1px solid var(--border);
       background: var(--surface-2);
       color: var(--text);
-      text-transform: uppercase;
+      text-transform: none;
       white-space: nowrap;
     }
     .bench-status.is-above {
@@ -1220,7 +1195,6 @@
     .operator-order {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-left: 6px solid var(--accent);
       border-radius: var(--radius);
       padding: 12px 14px;
       box-shadow: var(--shadow);
@@ -1249,14 +1223,14 @@
       align-items: center;
       gap: 4px;
       padding: 2px 8px;
-      font-size: 11.5px;
+      font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.04em;
+      
       border-radius: 999px;
       border: 1px solid var(--border);
       background: var(--surface-2);
       color: var(--text);
-      text-transform: uppercase;
+      text-transform: none;
       white-space: nowrap;
     }
     .trend-badge.is-improving {
@@ -1304,10 +1278,10 @@
       padding: 10px 12px;
     }
     .trend-stat .ts-label {
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
+      text-transform: none;
+      
       color: var(--text-muted);
     }
     .trend-stat .ts-value {
@@ -1327,10 +1301,10 @@
       margin-top: 10px;
     }
     .change-tracker .ct-section-label {
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
+      text-transform: none;
+      
       color: var(--text-muted);
     }
     .change-tracker .ct-list {
@@ -1379,7 +1353,7 @@
       display: block;
     }
     .chart .axis-text {
-      font-size: 11px;
+      font-size: 12px;
       fill: var(--text-muted);
     }
     .chart .grid-line {
@@ -1454,15 +1428,11 @@
       flex-direction: column;
       gap: 6px;
     }
-    .pxc-tile.is-good { border-left: 4px solid var(--good); }
-    .pxc-tile.is-warn { border-left: 4px solid var(--warn); }
-    .pxc-tile.is-danger { border-left: 4px solid var(--danger); }
-    .pxc-tile.is-accent { border-left: 4px solid var(--accent); }
     .pxc-tile .pxc-label {
       font-size: 12.5px;
       color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
+      text-transform: none;
+      
       font-weight: 700;
     }
     .pxc-tile .pxc-value {
@@ -1495,7 +1465,6 @@
     .office-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-left: 6px solid var(--accent);
       border-radius: var(--radius);
       padding: 16px 18px;
       box-shadow: var(--shadow);
@@ -1503,10 +1472,6 @@
       flex-direction: column;
       gap: 10px;
     }
-    .office-card.is-good { border-left-color: var(--good); }
-    .office-card.is-warn { border-left-color: var(--warn); }
-    .office-card.is-danger { border-left-color: var(--danger); }
-    .office-card.is-accent { border-left-color: var(--accent); }
     .office-card .oc-head {
       display: flex;
       justify-content: space-between;
@@ -1536,10 +1501,10 @@
       padding: 8px 10px;
     }
     .office-card .oc-stat .oc-stat-label {
-      font-size: 11.5px;
+      font-size: 12px;
       color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
+      text-transform: none;
+      
       font-weight: 600;
     }
     .office-card .oc-stat .oc-stat-value {
@@ -1548,7 +1513,7 @@
       letter-spacing: -0.005em;
     }
     .office-card .oc-stat .oc-stat-hint {
-      font-size: 11.5px;
+      font-size: 12px;
       color: var(--text-muted);
     }
     .office-card .oc-block {
@@ -1556,10 +1521,10 @@
       line-height: 1.45;
     }
     .office-card .oc-block-label {
-      font-size: 11.5px;
+      font-size: 12px;
       color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
+      text-transform: none;
+      
       font-weight: 700;
       margin-bottom: 4px;
     }
@@ -1580,9 +1545,9 @@
     }
     .office-card .oc-do-next strong {
       display: block;
-      font-size: 11.5px;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
+      font-size: 12px;
+      
+      text-transform: none;
       color: var(--text-muted);
       margin-bottom: 4px;
     }
@@ -1598,7 +1563,6 @@
     .review-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-left: 5px solid var(--danger);
       border-radius: var(--radius);
       padding: 14px 16px;
       box-shadow: var(--shadow);
@@ -1606,8 +1570,6 @@
       flex-direction: column;
       gap: 8px;
     }
-    .review-card.is-warn { border-left-color: var(--warn); }
-    .review-card.is-good { border-left-color: var(--good); }
     .review-card.is-new {
       background: linear-gradient(180deg, var(--danger-weak) 0%, var(--surface) 70%);
     }
@@ -1631,7 +1593,6 @@
       line-height: 1.55;
       color: var(--text);
       background: var(--surface-2);
-      border-left: 3px solid var(--border);
       padding: 10px 12px;
       border-radius: 4px;
       font-style: italic;
@@ -1650,9 +1611,9 @@
     }
     .review-card .rc-action strong {
       display: block;
-      font-size: 11.5px;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
+      font-size: 12px;
+      
+      text-transform: none;
       color: var(--text-muted);
       margin-bottom: 3px;
     }
@@ -1667,8 +1628,8 @@
     }
     .trend-table th {
       font-size: 12px;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
+      text-transform: none;
+      
       color: var(--text-muted);
       font-weight: 600;
     }
@@ -1696,7 +1657,6 @@
     .trend-table .spark span.is-zero { background: var(--border); }
     .trend-drill {
       background: var(--surface, #fafbfc);
-      border-left: 4px solid var(--accent, #4c84f7);
       padding: 12px 16px;
     }
     .trend-drill h4 {
@@ -1724,9 +1684,9 @@
       font-size: 0.95rem;
     }
     .trend-drill .drill-action strong {
-      text-transform: uppercase;
-      font-size: 11px;
-      letter-spacing: 0.05em;
+      text-transform: none;
+      font-size: 12px;
+      
       color: var(--text-muted);
       margin-right: 6px;
     }
@@ -1744,7 +1704,6 @@
     .signal-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-left: 5px solid var(--good);
       border-radius: var(--radius);
       padding: 14px 16px;
       box-shadow: var(--shadow);
@@ -1789,13 +1748,11 @@
       padding: 14px 16px;
       box-shadow: var(--shadow);
     }
-    .pattern-card.is-strength { border-left: 5px solid var(--good); }
-    .pattern-card.is-risk { border-left: 5px solid var(--danger); }
     .pattern-card .pc-label {
-      font-size: 11.5px;
+      font-size: 12px;
       color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
+      text-transform: none;
+      
       font-weight: 700;
       margin-bottom: 4px;
     }
@@ -1825,6 +1782,26 @@
       margin: 6px 0 10px;
     }
     .alert-policy strong { color: var(--text); }
+  
+    /* -------- Layout, 2026-12-24 -------- */
+    main { min-width: 0; }
+    .tabs { margin: 0 0 22px; gap: 4px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+    .tab { flex: none; border: 0; border-radius: 0; padding: 8px 12px; border-bottom: 2px solid transparent; }
+    .tab[aria-selected="true"] { background: transparent; box-shadow: none; top: 0; font-weight: 600; border-bottom-color: var(--accent); }
+    .tab-panel > section { margin: 0 0 28px !important; min-width: 0; }
+    .is-stale #status-pill, .is-stale #summary-meta { display: none; }
+    details.more { margin-top: 16px; }
+    details.more > summary { cursor: pointer; font-weight: 600; min-height: 32px; }
+    .fold-h { cursor: pointer; }
+    .fold-h > button { all: unset; cursor: pointer; font: inherit; color: inherit; display: inline-flex; align-items: center; gap: 10px; min-height: 32px; }
+    .fold-h > button:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+    .fold-h > button::after { content: ""; width: 7px; height: 7px; border-right: 2px solid var(--text-muted); border-bottom: 2px solid var(--text-muted); transform: rotate(45deg) translate(-2px, -2px); transition: transform .15s; }
+    section.folded .fold-h > button::after { transform: rotate(-45deg); }
+    .tab-panel > section.folded { margin: 0 !important; padding: 10px 0; border: 0 !important; border-top: 1px solid var(--border) !important; background: none !important; box-shadow: none !important; }
+    section.folded > :not(.fold-keep), section.folded > .fold-keep:not(.fold-h) > :not(.fold-h) { display: none !important; }
+    section.folded .fold-h { margin: 0 !important; font-size: 1rem; }
+    @media (prefers-reduced-motion: reduce) { .fold-h > button::after { transition: none; } }
+    @media print { section.folded > *, section.folded > .fold-keep > * { display: revert !important; } }
   </style>
 <!-- Clove OS shared skin: restyles this app to match Clove OS. Remove these two lines to revert. -->
 <link rel="stylesheet" href="https://clove-os-production.up.railway.app/skin/clove-skin.css">
@@ -1838,7 +1815,7 @@
         <span class="mark" aria-hidden="true">CD</span>
         <div>
           <h1>Clove Dental Outreach</h1>
-          <div class="sub">Patient-acquisition operations dashboard</div>
+          <div class="sub">Ads, reviews, search and outbound email</div>
         </div>
       </div>
       <div class="top-actions">
@@ -1859,26 +1836,10 @@
       <div id="section-error-banner" class="card" hidden
            style="border-color: var(--warn); background: var(--warn-weak); margin-bottom: 12px;"></div>
 
-      <!-- =================== Live daily (top, above tabs) =================== -->
-      <section id="live-daily" aria-label="Live daily snapshot" style="margin-bottom: 20px;">
-        <div class="ps-head" style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
-          <h2 style="margin:0;">Live daily</h2>
-          <span class="pill" id="live-daily-pill" style="background: var(--ok-weak, #e6f7ed); color: var(--ok, #0a7f3f); border:1px solid var(--ok, #0a7f3f); padding: 2px 10px; border-radius: 999px; font-size: 12px;">refreshing daily · 5am PT</span>
-          <span id="live-daily-refreshed" style="color: var(--muted, #666); font-size: 12px;"></span>
-        </div>
-        <p style="color: var(--muted, #666); margin: 6px 0 14px 0; font-size: 13px;">Yesterday + last 7d + last 30d across paid ads, Google reviews, organic search, and B2B outbound. Pulled live from Google Ads, GMB, GSC, and Gmail.</p>
-        <div id="live-daily-grid" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 14px;">
-          <div class="card" id="ld-paid" style="padding:14px;"></div>
-          <div class="card" id="ld-gmb" style="padding:14px;"></div>
-          <div class="card" id="ld-organic" style="padding:14px;"></div>
-          <div class="card" id="ld-b2b" style="padding:14px;"></div>
-        </div>
-      </section>
-
       <div class="tabs" role="tablist" aria-label="Dashboard sections">
         <button class="tab" role="tab" id="tab-summary"
                 aria-controls="panel-summary" aria-selected="true">
-          Operator Summary
+          Summary
         </button>
         <button class="tab" role="tab" id="tab-reviews"
                 aria-controls="panel-reviews" aria-selected="false">
@@ -1910,6 +1871,22 @@
       <div id="panel-summary" class="tab-panel" role="tabpanel"
            aria-labelledby="tab-summary" tabindex="0">
         <p class="tab-meta" id="summary-meta"></p>
+
+      <!-- =================== Live daily (top of Summary) =================== -->
+      <section id="live-daily" aria-label="Live daily snapshot" style="margin-bottom: 20px;">
+        <div class="ps-head" style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+          <h2 id="live-daily-h" style="margin:0;">Ads, reviews and search</h2>
+          <span class="pill" id="live-daily-pill" hidden></span>
+          <span id="live-daily-refreshed" style="color: var(--muted, #666); font-size: 12px;"></span>
+        </div>
+        <p class="tab-meta" style="margin:6px 0 14px;">The latest day, last 7 days and last 30 days, from Google Ads, Google Business Profile and Search Console.</p>
+        <div id="live-daily-grid" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 16px; align-items: start;">
+          <div class="card" id="ld-paid" style="padding:18px;"></div>
+          <div class="card" id="ld-gmb" style="padding:18px;"></div>
+          <div class="card" id="ld-organic" style="padding:18px;"></div>
+          <div class="card" id="ld-b2b" style="padding:18px;"></div>
+        </div>
+      </section>
 
         <div id="summary-stale-banner" class="card" hidden
              style="border-color: var(--warn); background: var(--warn-weak); margin-bottom: 12px;"></div>
@@ -2125,6 +2102,32 @@
         <p class="tab-meta" id="ads-compact-note">Last 30d.</p>
 
         <!-- Paid ads dynamic action system (top of tab) -->
+
+        <!-- Action board: Do these today -->
+        <section aria-labelledby="ads-top5"
+                 class="priority-strip" id="ads-top5-section">
+          <div class="ps-head">
+            <h2 id="ads-top5">Do these today</h2>
+            <span class="pill priority is-high" aria-hidden="true">
+              Top 5 by opportunity
+            </span>
+          </div>
+          <div class="top5-grid" id="ads-top5-grid"></div>
+        </section>
+
+        <!-- Top blended Paid Ads summary (CPA, CPC, CTR, CVR, conv/day, spend/day, calls/day) -->
+        <section aria-labelledby="ads-top-summary"
+                 class="paid-summary" id="ads-top-summary">
+          <div class="ps-head">
+            <h2 id="ads-top-summary-h">Paid ads performance</h2>
+            <span class="pill" id="ads-top-summary-period"
+                  aria-live="polite"></span>
+          </div>
+          <div class="paid-summary-grid" id="ads-top-summary-grid"></div>
+          <div class="paid-summary-rules" id="ads-top-summary-rules"></div>
+          <div class="paid-summary-bench" id="ads-top-summary-bench"></div>
+        </section>
+
         <section aria-labelledby="ads-paction-h"
                  class="priority-strip" id="ads-paction-section">
           <div class="ps-head">
@@ -2150,37 +2153,12 @@
           </h3>
           <div id="ads-paction-per-office"></div>
 
-          <h3 style="margin-top:14px;font-size:1.05rem;">
-            Full action queue (owner · status · impact · writeback tier)
-          </h3>
-          <div class="action-queue" id="ads-paction-queue"></div>
+          <details class="more">
+            <summary>Full action queue (owner, status, impact, writeback tier)</summary>
+            <div class="action-queue" id="ads-paction-queue"></div>
+          </details>
           <div class="section-meta" id="ads-paction-blocker"
                style="margin-top:8px;font-style:italic;"></div>
-        </section>
-
-        <!-- Action board: Do these today -->
-        <section aria-labelledby="ads-top5"
-                 class="priority-strip" id="ads-top5-section">
-          <div class="ps-head">
-            <h2 id="ads-top5">Do these today</h2>
-            <span class="pill priority is-high" aria-hidden="true">
-              Top 5 by opportunity
-            </span>
-          </div>
-          <div class="top5-grid" id="ads-top5-grid"></div>
-        </section>
-
-        <!-- Top blended Paid Ads summary (CPA, CPC, CTR, CVR, conv/day, spend/day, calls/day) -->
-        <section aria-labelledby="ads-top-summary"
-                 class="paid-summary" id="ads-top-summary">
-          <div class="ps-head">
-            <h2 id="ads-top-summary-h">Paid ads performance</h2>
-            <span class="pill" id="ads-top-summary-period"
-                  aria-live="polite"></span>
-          </div>
-          <div class="paid-summary-grid" id="ads-top-summary-grid"></div>
-          <div class="paid-summary-rules" id="ads-top-summary-rules"></div>
-          <div class="paid-summary-bench" id="ads-top-summary-bench"></div>
         </section>
 
         <!-- Call quality: aggregates only. -->
@@ -2605,7 +2583,7 @@
     </main>
 
     <footer class="foot">
-      <div>Updated daily. Public data is aggregated.
+      <div>Public data is aggregated.
         <span id="generated" class="updated mono"></span></div>
     </footer>
   </div>
@@ -6526,7 +6504,7 @@
         _safeRender("automations", function () { renderAutomations(s.automations); });
         try {
           var gen = $("generated");
-          if (gen) gen.textContent = s.generated_at || "";
+          if (gen) gen.textContent = s.generated_at ? "Updated " + stampPT(s.generated_at) : "";
         } catch (_) {}
         _showSectionErrorBanner();
       }
@@ -6830,7 +6808,7 @@
           return;
         }
         if (meta) meta.textContent = os.subtitle || "";
-        if (pill) pill.textContent = os.generated_at ? ("Snapshot " + os.generated_at) : "";
+        if (pill) pill.textContent = os.generated_at ? ("As of " + stampPT(os.generated_at)) : "";
 
         (os.kpi_cards || []).forEach(function (c) {
           grid.appendChild(_summaryKpiCard(c));
@@ -6888,7 +6866,7 @@
         // Channel freshness
         var cf = os.channel_freshness || {};
         var frows = [
-          ["Snapshot", os.generated_at || "—", ""],
+          ["Snapshot", stampPT(os.generated_at) || "—", ""],
           ["Paid Ads", cf.paid_ads || "—", ""],
           ["Calls", cf.calls || "—", ""],
           ["GMB Reviews", cf.gmb || "—",
@@ -7235,9 +7213,9 @@
           }
           function tile(label, value, sub, valueColor) {
             return '<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:10px;">'
-                 + '<div style="font-size:10px;font-weight:600;color:#0f172a;text-transform:uppercase;letter-spacing:0.4px;">' + label + '</div>'
+                 + '<div style="font-size:12px;font-weight:600;color:#0f172a;text-transform:uppercase;letter-spacing:0.4px;">' + label + '</div>'
                  + '<div style="font-weight:700;font-size:22px;color:' + (valueColor||'#0f172a') + ';line-height:1.1;margin-top:2px;">' + value + '</div>'
-                 + '<div style="font-size:10px;color:#475569;margin-top:2px;">' + sub + '</div>'
+                 + '<div style="font-size:12px;color:#475569;margin-top:2px;">' + sub + '</div>'
                  + '</div>';
           }
           host.innerHTML =
@@ -8248,68 +8226,68 @@
             var x = j*(bw+1);
             var y = sh - h;
             var isY = j === series.length-1;
-            spark += '<rect x="'+x.toFixed(1)+'" y="'+y+'" width="'+bw.toFixed(1)+'" height="'+h+'" fill="'+(isY?'#0f172a':'#94a3b8')+'" rx="1"/>';
+            spark += '<rect x="'+x.toFixed(1)+'" y="'+y+'" width="'+bw.toFixed(1)+'" height="'+h+'" fill="'+(isY?'var(--text)':'var(--border)')+'" rx="1"/>';
           }
           spark += '</svg>';
 
           var html = '';
           // KPI strip
           html += '<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">';
-          html += '<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:10px;">'
-                + '<div style="font-size:10px;font-weight:600;color:#0f172a;text-transform:uppercase;letter-spacing:0.4px;">Yesterday</div>'
-                + '<div style="font-weight:700;font-size:24px;color:#0f172a;line-height:1.1;margin-top:2px;">'+fmtI(sum.yesterday_reviews)+'</div>'
-                + '<div style="font-size:10px;color:#475569;margin-top:2px;">'+(sum.offices_zero_yesterday!=null?(sum.offices_zero_yesterday+' offices at 0'):'')+'</div>'
+          html += '<div style="background:transparent;border:1px solid var(--border);border-radius:6px;padding:10px;">'
+                + '<div style="font-size:12px;font-weight:600;color:var(--text);">Yesterday</div>'
+                + '<div style="font-weight:700;font-size:24px;color:var(--text);line-height:1.1;margin-top:2px;">'+fmtI(sum.yesterday_reviews)+'</div>'
+                + '<div style="font-size:12px;color:var(--text-muted);margin-top:2px;">'+(sum.offices_zero_yesterday!=null?(sum.offices_zero_yesterday+' offices at 0'):'')+'</div>'
                 + '</div>';
-          html += '<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:10px;">'
-                + '<div style="font-size:10px;font-weight:600;color:#0f172a;text-transform:uppercase;letter-spacing:0.4px;">Last 7d</div>'
-                + '<div style="font-weight:700;font-size:24px;color:#0f172a;line-height:1.1;margin-top:2px;">'+fmtI(sum.last_7d_reviews)+'</div>'
-                + '<div style="font-size:10px;color:#475569;margin-top:2px;">vs '+fmtI(sum.prior_7d_reviews)+' prior 7d</div>'
+          html += '<div style="background:transparent;border:1px solid var(--border);border-radius:6px;padding:10px;">'
+                + '<div style="font-size:12px;font-weight:600;color:var(--text);">Last 7d</div>'
+                + '<div style="font-weight:700;font-size:24px;color:var(--text);line-height:1.1;margin-top:2px;">'+fmtI(sum.last_7d_reviews)+'</div>'
+                + '<div style="font-size:12px;color:var(--text-muted);margin-top:2px;">vs '+fmtI(sum.prior_7d_reviews)+' prior 7d</div>'
                 + '</div>';
-          html += '<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:10px;">'
-                + '<div style="font-size:10px;font-weight:600;color:#0f172a;text-transform:uppercase;letter-spacing:0.4px;">30d Rolling</div>'
-                + '<div style="font-weight:700;font-size:24px;color:#0f172a;line-height:1.1;margin-top:2px;">'+fmtI(sum.last_30d_reviews)+'</div>'
-                + '<div style="font-size:10px;color:#475569;margin-top:2px;">avg '+fmtR(sum.avg_rating_30d)+'</div>'
+          html += '<div style="background:transparent;border:1px solid var(--border);border-radius:6px;padding:10px;">'
+                + '<div style="font-size:12px;font-weight:600;color:var(--text);">30d Rolling</div>'
+                + '<div style="font-weight:700;font-size:24px;color:var(--text);line-height:1.1;margin-top:2px;">'+fmtI(sum.last_30d_reviews)+'</div>'
+                + '<div style="font-size:12px;color:var(--text-muted);margin-top:2px;">avg '+fmtR(sum.avg_rating_30d)+'</div>'
                 + '</div>';
-          html += '<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:10px;">'
-                + '<div style="font-size:10px;font-weight:600;color:#0f172a;text-transform:uppercase;letter-spacing:0.4px;">Velocity</div>'
+          html += '<div style="background:transparent;border:1px solid var(--border);border-radius:6px;padding:10px;">'
+                + '<div style="font-size:12px;font-weight:600;color:var(--text);">Velocity</div>'
                 + '<div style="font-weight:700;font-size:24px;color:'+vcol+';line-height:1.1;margin-top:2px;">'+varr+' '+vpct+'</div>'
-                + '<div style="font-size:10px;color:#475569;margin-top:2px;">7d '+(vd>0?'+':'')+vd+' vs prior</div>'
+                + '<div style="font-size:12px;color:var(--text-muted);margin-top:2px;">7d '+(vd>0?'+':'')+vd+' vs prior</div>'
                 + '</div>';
           html += '</div>';
 
           // Spark strip
           if (series.length) {
-            html += '<div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;padding:10px 12px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;">'
-                  + '<div style="font-size:10px;font-weight:600;color:#0f172a;text-transform:uppercase;letter-spacing:0.4px;">Last 14 days</div>'
+            html += '<div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;padding:10px 12px;background:transparent;border:1px solid var(--border);border-radius:6px;">'
+                  + '<div style="font-size:12px;font-weight:600;color:var(--text);">Last 14 days</div>'
                   + spark
-                  + '<div style="font-size:11px;color:#475569;margin-left:auto;">peak '+fmtI(maxSp)+'/day</div>'
+                  + '<div style="font-size:12px;color:var(--text-muted);margin-left:auto;">peak '+fmtI(maxSp)+'/day</div>'
                   + '</div>';
           }
 
           // Yesterday-by-office
-          html += '<div style="font-size:11px;font-weight:600;color:#0f172a;text-transform:uppercase;letter-spacing:0.4px;margin:4px 0 6px 0;">Yesterday by office</div>';
-          html += '<table style="width:100%;border-collapse:collapse;font-size:13px;"><thead><tr style="text-align:left;border-bottom:1px solid #e2e8f0;color:#334155;font-weight:600;"><th style="padding:5px 4px;">Office</th><th style="padding:5px 4px;text-align:right;">Reviews</th><th style="padding:5px 4px;text-align:right;">Avg</th></tr></thead><tbody>';
+          html += '<div style="font-size:12px;font-weight:600;color:var(--text);margin:4px 0 6px 0;">Yesterday by office</div>';
+          html += '<table style="width:100%;border-collapse:collapse;font-size:13px;"><thead><tr style="text-align:left;border-bottom:1px solid var(--border);color:var(--text);font-weight:600;"><th style="padding:5px 4px;">Office</th><th style="padding:5px 4px;text-align:right;">Reviews</th><th style="padding:5px 4px;text-align:right;">Avg</th></tr></thead><tbody>';
           daily.forEach(function(r){
             var isZero = (r.reviews_yesterday||0) === 0;
-            var col = isZero ? '#b02a1e' : '#0f172a';
-            var bg = isZero ? '#fef2f2' : 'transparent';
-            html += '<tr style="border-bottom:1px solid #f1f5f9;background:'+bg+';">'
+            var col = isZero ? 'var(--danger)' : 'var(--text)';
+            var bg = isZero ? 'transparent' : 'transparent';
+            html += '<tr style="border-bottom:1px solid var(--border);background:'+bg+';">'
                   + '<td style="padding:5px 4px;color:'+col+';">'+escH(r.office)+'</td>'
                   + '<td style="padding:5px 4px;text-align:right;font-weight:600;color:'+col+';">'+fmtI(r.reviews_yesterday)+'</td>'
-                  + '<td style="padding:5px 4px;text-align:right;color:#334155;">'+fmtR(r.avg_rating_yesterday)+'</td>'
+                  + '<td style="padding:5px 4px;text-align:right;color:var(--text);">'+fmtR(r.avg_rating_yesterday)+'</td>'
                   + '</tr>';
           });
           html += '</tbody></table>';
 
           if (sum.zero_yesterday_offices && sum.zero_yesterday_offices.length) {
-            html += '<div style="margin-top:12px;padding:10px 12px;background:#fef2f2;border:1px solid #fecaca;border-radius:6px;font-size:13px;color:#7f1d1d;">'
+            html += '<div style="margin-top:12px;padding:10px 12px;background:transparent;border:1px solid var(--border);border-radius:6px;font-size:13px;color:var(--text);">'
                   + '<strong>Action:</strong> '+sum.zero_yesterday_offices.length+' offices had 0 reviews yesterday \u2014 '+escH(sum.zero_yesterday_offices.join(', '))+'. Trigger post-appt review SMS today.'
                   + '</div>';
           }
           host.innerHTML = html;
         } catch (err) {
           var h2 = document.getElementById('rev-daily-pulse-card');
-          if (h2) h2.innerHTML = '<p style="color:#b02a1e;font-size:12px;margin:0;">Pulse render error: '+String(err && err.message || err)+'</p>';
+          if (h2) h2.innerHTML = '<p style="color:var(--danger);font-size:12px;margin:0;">Pulse render error: '+String(err && err.message || err)+'</p>';
         }
       }
 
@@ -9041,6 +9019,11 @@
         }
       }
 
+      function stampPT(v) {
+        var d = new Date(v);
+        return !v || isNaN(d) ? (v || "") : d.toLocaleString("en-US", { month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit", timeZone: "America/Los_Angeles" }) + " PT";
+      }
+
       // -------- Live daily renderer (top section, above tabs) --------
       function renderLiveDaily(snap) {
         if (!snap) return;
@@ -9055,7 +9038,16 @@
         if (refEl && snap.generated_at) {
           try {
             var d = new Date(snap.generated_at);
-            refEl.textContent = 'refreshed ' + d.toLocaleString('en-US', {month:'short', day:'numeric', hour:'numeric', minute:'2-digit', timeZone:'America/Los_Angeles'}) + ' PT';
+            refEl.textContent = 'Updated ' + d.toLocaleString('en-US', {month:'short', day:'numeric', year:'numeric', hour:'numeric', minute:'2-digit', timeZone:'America/Los_Angeles'}) + ' PT';
+            var ageDays = Math.floor((Date.now() - d.getTime()) / 86400000);
+            var agePill = document.getElementById('live-daily-pill');
+            if (agePill && ageDays >= 2) {
+              agePill.className = 'pill warn';
+              agePill.textContent = ageDays + ' days old. "Yesterday" means the day before this update.';
+              agePill.hidden = false;
+              // The "Operational" and "refreshed daily" lines come from the old snapshot, so they are no longer true.
+              document.body.classList.add('is-stale');
+            }
           } catch(e){}
         }
 
@@ -9064,16 +9056,16 @@
         var paidEl = document.getElementById('ld-paid');
         if (paid && paidEl) {
           var rows = (paid.rows || []).slice().sort(function(a,b){ return (b.last_7d_spend_usd||0) - (a.last_7d_spend_usd||0); });
-          var html = '<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;"><h3 style="margin:0;font-size:16px;">Paid ads</h3><span style="font-size:11px;color:var(--muted,#666);">by office</span></div>';
-          html += '<div style="display:flex;gap:16px;margin-bottom:10px;font-size:13px;"><div><div style="color:var(--muted,#666);font-size:11px;">7d spend</div><div style="font-weight:600;font-size:18px;">'+fmtUSD(paid.totals && paid.totals.last_7d_spend_usd)+'</div></div><div><div style="color:var(--muted,#666);font-size:11px;">30d spend</div><div style="font-weight:600;font-size:18px;">'+fmtUSD(paid.totals && paid.totals.last_30d_spend_usd)+'</div></div></div>';
-          html += '<table style="width:100%;border-collapse:collapse;font-size:12px;"><thead><tr style="text-align:left;border-bottom:1px solid var(--border,#e5e5e5);color:var(--muted,#666);"><th style="padding:4px 4px;">Office</th><th style="padding:4px 4px;text-align:right;">Yest</th><th style="padding:4px 4px;text-align:right;">7d</th><th style="padding:4px 4px;text-align:right;">7d CPA</th><th style="padding:4px 4px;text-align:right;">30d</th></tr></thead><tbody>';
+          var html = '<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;"><h3 style="margin:0;font-size:16px;">Paid ads</h3><span style="font-size:12px;color:var(--text-muted);">by office</span></div>';
+          html += '<div style="display:flex;gap:16px;margin-bottom:10px;font-size:13px;"><div><div style="color:var(--text-muted);font-size:12px;">7d spend</div><div style="font-weight:600;font-size:18px;">'+fmtUSD(paid.totals && paid.totals.last_7d_spend_usd)+'</div></div><div><div style="color:var(--text-muted);font-size:12px;">30d spend</div><div style="font-weight:600;font-size:18px;">'+fmtUSD(paid.totals && paid.totals.last_30d_spend_usd)+'</div></div></div>';
+          html += '<table style="width:100%;border-collapse:collapse;font-size:13.5px;"><thead><tr style="text-align:left;border-bottom:1px solid var(--border,#e5e5e5);color:var(--text-muted);"><th style="padding:7px 4px;">Office</th><th style="padding:7px 4px;text-align:right;">Yest</th><th style="padding:7px 4px;text-align:right;">7d</th><th style="padding:7px 4px;text-align:right;">7d CPA</th><th style="padding:7px 4px;text-align:right;">30d</th></tr></thead><tbody>';
           rows.forEach(function(r){
-            html += '<tr style="border-bottom:1px solid var(--border-weak,#f3f3f3);"><td style="padding:4px 4px;">'+esc(r.office)+'</td><td style="padding:4px 4px;text-align:right;">'+fmtUSD(r.yesterday_spend_usd)+'</td><td style="padding:4px 4px;text-align:right;">'+fmtUSD(r.last_7d_spend_usd)+'</td><td style="padding:4px 4px;text-align:right;">'+fmtUSD2(r.last_7d_cpa_usd)+'</td><td style="padding:4px 4px;text-align:right;">'+fmtUSD(r.last_30d_spend_usd)+'</td></tr>';
+            html += '<tr style="border-bottom:1px solid var(--border);"><td style="padding:7px 4px;">'+esc(r.office)+'</td><td style="padding:7px 4px;text-align:right;">'+fmtUSD(r.yesterday_spend_usd)+'</td><td style="padding:7px 4px;text-align:right;">'+fmtUSD(r.last_7d_spend_usd)+'</td><td style="padding:7px 4px;text-align:right;">'+fmtUSD2(r.last_7d_cpa_usd)+'</td><td style="padding:7px 4px;text-align:right;">'+fmtUSD(r.last_30d_spend_usd)+'</td></tr>';
           });
           html += '</tbody></table>';
           paidEl.innerHTML = html;
         } else if (paidEl) {
-          paidEl.innerHTML = '<h3 style="margin:0 0 6px 0;font-size:16px;">Paid ads</h3><p style="color:var(--muted,#666);font-size:13px;margin:0;">No data yet \u2014 next cron run 5am PT.</p>';
+          paidEl.innerHTML = '<h3 style="margin:0 0 6px 0;font-size:16px;">Paid ads</h3><p style="color:var(--text-muted);font-size:13px;margin:0;">No data yet \u2014 next cron run 5am PT.</p>';
         }
 
         // ---- GMB (daily first → 30d rolling → velocity) ----
@@ -9089,7 +9081,7 @@
 
             // velocity color: green up / red down / slate flat
             var velDelta = (sum.velocity_delta == null) ? 0 : Number(sum.velocity_delta);
-            var velColor = velDelta > 0 ? '#0a7c3f' : (velDelta < 0 ? '#b02a1e' : '#334155');
+            var velColor = velDelta > 0 ? 'var(--good)' : (velDelta < 0 ? 'var(--danger)' : 'var(--text)');
             var velArrow = velDelta > 0 ? '\u25B2' : (velDelta < 0 ? '\u25BC' : '\u2022');
             var velPctStr = (sum.velocity_pct == null) ? '\u2014' : (velDelta > 0 ? '+' : '') + Math.round(sum.velocity_pct) + '%';
 
@@ -9103,61 +9095,61 @@
               var x = j * (barW + 1);
               var y = spHeight - h;
               var isYest = j === series.length - 1;
-              spark += '<rect x="' + x.toFixed(1) + '" y="' + y + '" width="' + barW.toFixed(1) + '" height="' + h + '" fill="' + (isYest ? '#0f172a' : '#94a3b8') + '" rx="1"/>';
+              spark += '<rect x="' + x.toFixed(1) + '" y="' + y + '" width="' + barW.toFixed(1) + '" height="' + h + '" fill="' + (isYest ? 'var(--text)' : 'var(--border)') + '" rx="1"/>';
             }
             spark += '</svg>';
 
             var ghtml = '';
-            ghtml += '<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px;"><h3 style="margin:0;font-size:16px;color:#0f172a;">Google reviews</h3><span style="font-size:11px;color:#64748b;">Yesterday \u2192 30d \u2192 velocity</span></div>';
+            ghtml += '<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px;"><h3 style="margin:0;font-size:16px;color:var(--text);">Google reviews</h3><span style="font-size:12px;color:var(--text-muted);"></span></div>';
 
             // ---- KPI STRIP: 4 tiles ----
-            ghtml += '<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">';
+            ghtml += '<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:12px;">';
             // Yesterday
-            ghtml += '<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:8px;">'
-                   + '<div style="font-size:10px;font-weight:600;color:#0f172a;text-transform:uppercase;letter-spacing:0.4px;">Yesterday</div>'
-                   + '<div style="font-weight:700;font-size:22px;color:#0f172a;line-height:1.1;margin-top:2px;">' + fmtInt(sum.yesterday_reviews) + '</div>'
-                   + '<div style="font-size:10px;color:#475569;margin-top:2px;">' + (sum.offices_zero_yesterday != null ? (sum.offices_zero_yesterday + ' offices at 0') : '') + '</div>'
+            ghtml += '<div style="background:transparent;border:1px solid var(--border);border-radius:6px;padding:8px;">'
+                   + '<div style="font-size:12px;font-weight:600;color:var(--text);">Yesterday</div>'
+                   + '<div style="font-weight:700;font-size:22px;color:var(--text);line-height:1.1;margin-top:2px;">' + fmtInt(sum.yesterday_reviews) + '</div>'
+                   + '<div style="font-size:12px;color:var(--text-muted);margin-top:2px;">' + (sum.offices_zero_yesterday != null ? (sum.offices_zero_yesterday + ' offices at 0') : '') + '</div>'
                    + '</div>';
             // 7d
-            ghtml += '<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:8px;">'
-                   + '<div style="font-size:10px;font-weight:600;color:#0f172a;text-transform:uppercase;letter-spacing:0.4px;">Last 7d</div>'
-                   + '<div style="font-weight:700;font-size:22px;color:#0f172a;line-height:1.1;margin-top:2px;">' + fmtInt(sum.last_7d_reviews) + '</div>'
-                   + '<div style="font-size:10px;color:#475569;margin-top:2px;">vs ' + fmtInt(sum.prior_7d_reviews) + ' prior 7d</div>'
+            ghtml += '<div style="background:transparent;border:1px solid var(--border);border-radius:6px;padding:8px;">'
+                   + '<div style="font-size:12px;font-weight:600;color:var(--text);">Last 7 days</div>'
+                   + '<div style="font-weight:700;font-size:22px;color:var(--text);line-height:1.1;margin-top:2px;">' + fmtInt(sum.last_7d_reviews) + '</div>'
+                   + '<div style="font-size:12px;color:var(--text-muted);margin-top:2px;">vs ' + fmtInt(sum.prior_7d_reviews) + ' prior 7d</div>'
                    + '</div>';
             // 30d
-            ghtml += '<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:8px;">'
-                   + '<div style="font-size:10px;font-weight:600;color:#0f172a;text-transform:uppercase;letter-spacing:0.4px;">30d Rolling</div>'
-                   + '<div style="font-weight:700;font-size:22px;color:#0f172a;line-height:1.1;margin-top:2px;">' + fmtInt(sum.last_30d_reviews) + '</div>'
-                   + '<div style="font-size:10px;color:#475569;margin-top:2px;">avg ' + fmtRating(sum.avg_rating_30d) + '</div>'
+            ghtml += '<div style="background:transparent;border:1px solid var(--border);border-radius:6px;padding:8px;">'
+                   + '<div style="font-size:12px;font-weight:600;color:var(--text);">Last 30 days</div>'
+                   + '<div style="font-weight:700;font-size:22px;color:var(--text);line-height:1.1;margin-top:2px;">' + fmtInt(sum.last_30d_reviews) + '</div>'
+                   + '<div style="font-size:12px;color:var(--text-muted);margin-top:2px;">avg ' + fmtRating(sum.avg_rating_30d) + '</div>'
                    + '</div>';
             // Velocity
-            ghtml += '<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:8px;">'
-                   + '<div style="font-size:10px;font-weight:600;color:#0f172a;text-transform:uppercase;letter-spacing:0.4px;">Velocity</div>'
+            ghtml += '<div style="background:transparent;border:1px solid var(--border);border-radius:6px;padding:8px;">'
+                   + '<div style="font-size:12px;font-weight:600;color:var(--text);">Change, 7 days</div>'
                    + '<div style="font-weight:700;font-size:22px;color:' + velColor + ';line-height:1.1;margin-top:2px;">' + velArrow + ' ' + velPctStr + '</div>'
-                   + '<div style="font-size:10px;color:#475569;margin-top:2px;">7d ' + (velDelta > 0 ? '+' : '') + velDelta + ' vs prior</div>'
+                   + '<div style="font-size:12px;color:var(--text-muted);margin-top:2px;">7d ' + (velDelta > 0 ? '+' : '') + velDelta + ' vs prior</div>'
                    + '</div>';
             ghtml += '</div>';
 
             // ---- 14d sparkline strip ----
             if (series.length) {
-              ghtml += '<div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;padding:8px 10px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;">'
-                     + '<div style="font-size:10px;font-weight:600;color:#0f172a;text-transform:uppercase;letter-spacing:0.4px;">Last 14d</div>'
+              ghtml += '<div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;padding:8px 10px;background:transparent;border:1px solid var(--border);border-radius:6px;">'
+                     + '<div style="font-size:12px;font-weight:600;color:var(--text);">Last 14 days</div>'
                      + spark
-                     + '<div style="font-size:11px;color:#475569;margin-left:auto;">peak ' + fmtInt(maxSp) + '/day</div>'
+                     + '<div style="font-size:12px;color:var(--text-muted);margin-left:auto;">peak ' + fmtInt(maxSp) + '/day</div>'
                      + '</div>';
             }
 
             // ---- DAILY — yesterday per office ----
-            ghtml += '<div style="font-size:11px;font-weight:600;color:#0f172a;text-transform:uppercase;letter-spacing:0.4px;margin:6px 0 4px 0;">Yesterday by office</div>';
-            ghtml += '<table style="width:100%;border-collapse:collapse;font-size:12px;margin-bottom:12px;"><thead><tr style="text-align:left;border-bottom:1px solid #e2e8f0;color:#334155;font-weight:600;"><th style="padding:4px 4px;">Office</th><th style="padding:4px 4px;text-align:right;">Reviews</th><th style="padding:4px 4px;text-align:right;">Avg</th></tr></thead><tbody>';
+            ghtml += '<div style="font-size:12px;font-weight:600;color:var(--text);margin:6px 0 4px 0;">Yesterday by office</div>';
+            ghtml += '<table style="width:100%;border-collapse:collapse;font-size:13.5px;margin-bottom:12px;"><thead><tr style="text-align:left;border-bottom:1px solid var(--border);color:var(--text);font-weight:600;"><th style="padding:7px 4px;">Office</th><th style="padding:7px 4px;text-align:right;">Reviews</th><th style="padding:7px 4px;text-align:right;">Avg</th></tr></thead><tbody>';
             daily.forEach(function(r){
               var isZero = (r.reviews_yesterday || 0) === 0;
-              var color = isZero ? '#b02a1e' : '#0f172a';
-              var bg = isZero ? '#fef2f2' : 'transparent';
-              ghtml += '<tr style="border-bottom:1px solid #f1f5f9;background:' + bg + ';">'
-                     + '<td style="padding:4px 4px;color:' + color + ';">' + esc(r.office) + '</td>'
-                     + '<td style="padding:4px 4px;text-align:right;font-weight:600;color:' + color + ';">' + fmtInt(r.reviews_yesterday) + '</td>'
-                     + '<td style="padding:4px 4px;text-align:right;color:#334155;">' + fmtRating(r.avg_rating_yesterday) + '</td>'
+              var color = isZero ? 'var(--danger)' : 'var(--text)';
+              var bg = isZero ? 'transparent' : 'transparent';
+              ghtml += '<tr style="border-bottom:1px solid var(--border);background:' + bg + ';">'
+                     + '<td style="padding:7px 4px;color:' + color + ';">' + esc(r.office) + '</td>'
+                     + '<td style="padding:7px 4px;text-align:right;font-weight:600;color:' + color + ';">' + fmtInt(r.reviews_yesterday) + '</td>'
+                     + '<td style="padding:7px 4px;text-align:right;color:var(--text);">' + fmtRating(r.avg_rating_yesterday) + '</td>'
                      + '</tr>';
             });
             ghtml += '</tbody></table>';
@@ -9165,72 +9157,72 @@
             // ---- 30d rolling + velocity combined ----
             var velMap = {};
             vel.forEach(function(v){ velMap[v.office] = v; });
-            ghtml += '<div style="font-size:11px;font-weight:600;color:#0f172a;text-transform:uppercase;letter-spacing:0.4px;margin:6px 0 4px 0;">30d rolling &amp; 7d velocity</div>';
-            ghtml += '<table style="width:100%;border-collapse:collapse;font-size:12px;"><thead><tr style="text-align:left;border-bottom:1px solid #e2e8f0;color:#334155;font-weight:600;"><th style="padding:4px 4px;">Office</th><th style="padding:4px 4px;text-align:right;">30d</th><th style="padding:4px 4px;text-align:right;">30d avg</th><th style="padding:4px 4px;text-align:right;">7d</th><th style="padding:4px 4px;text-align:right;">Prior 7d</th><th style="padding:4px 4px;text-align:right;">\u0394</th></tr></thead><tbody>';
+            ghtml += '<div style="font-size:12px;font-weight:600;color:var(--text);margin:6px 0 4px 0;">Last 30 days, and the last 7 against the 7 before</div>';
+            ghtml += '<table style="width:100%;border-collapse:collapse;font-size:13.5px;"><thead><tr style="text-align:left;border-bottom:1px solid var(--border);color:var(--text);font-weight:600;"><th style="padding:7px 4px;">Office</th><th style="padding:7px 4px;text-align:right;">30d</th><th style="padding:7px 4px;text-align:right;">30d avg</th><th style="padding:7px 4px;text-align:right;">7d</th><th style="padding:7px 4px;text-align:right;">Prior 7d</th><th style="padding:7px 4px;text-align:right;">\u0394</th></tr></thead><tbody>';
             roll.forEach(function(r){
               var v = velMap[r.office] || {};
               var d = v.delta;
-              var dColor = d > 0 ? '#0a7c3f' : (d < 0 ? '#b02a1e' : '#64748b');
+              var dColor = d > 0 ? 'var(--good)' : (d < 0 ? 'var(--danger)' : 'var(--text-muted)');
               var dStr = (d == null) ? '\u2014' : (d > 0 ? '+' : '') + d;
-              ghtml += '<tr style="border-bottom:1px solid #f1f5f9;">'
-                     + '<td style="padding:4px 4px;color:#0f172a;">' + esc(r.office) + '</td>'
-                     + '<td style="padding:4px 4px;text-align:right;font-weight:600;color:#0f172a;">' + fmtInt(r.reviews_last_30d) + '</td>'
-                     + '<td style="padding:4px 4px;text-align:right;color:#334155;">' + fmtRating(r.avg_rating_last_30d) + '</td>'
-                     + '<td style="padding:4px 4px;text-align:right;color:#334155;">' + fmtInt(v.reviews_last_7d) + '</td>'
-                     + '<td style="padding:4px 4px;text-align:right;color:#64748b;">' + fmtInt(v.reviews_prior_7d) + '</td>'
-                     + '<td style="padding:4px 4px;text-align:right;font-weight:600;color:' + dColor + ';">' + dStr + '</td>'
+              ghtml += '<tr style="border-bottom:1px solid var(--border);">'
+                     + '<td style="padding:7px 4px;color:var(--text);">' + esc(r.office) + '</td>'
+                     + '<td style="padding:7px 4px;text-align:right;font-weight:600;color:var(--text);">' + fmtInt(r.reviews_last_30d) + '</td>'
+                     + '<td style="padding:7px 4px;text-align:right;color:var(--text);">' + fmtRating(r.avg_rating_last_30d) + '</td>'
+                     + '<td style="padding:7px 4px;text-align:right;color:var(--text);">' + fmtInt(v.reviews_last_7d) + '</td>'
+                     + '<td style="padding:7px 4px;text-align:right;color:var(--text-muted);">' + fmtInt(v.reviews_prior_7d) + '</td>'
+                     + '<td style="padding:7px 4px;text-align:right;font-weight:600;color:' + dColor + ';">' + dStr + '</td>'
                      + '</tr>';
             });
             ghtml += '</tbody></table>';
 
             // ---- Zero-yesterday action ----
             if (sum.zero_yesterday_offices && sum.zero_yesterday_offices.length) {
-              ghtml += '<div style="margin-top:10px;padding:8px 10px;background:#fef2f2;border:1px solid #fecaca;border-radius:6px;font-size:12px;color:#7f1d1d;">'
+              ghtml += '<div style="margin-top:10px;padding:8px 10px;background:transparent;border:1px solid var(--border);border-radius:6px;font-size:12px;color:var(--text);">'
                      + '<strong>Action:</strong> ' + sum.zero_yesterday_offices.length + ' offices had 0 reviews yesterday \u2014 '
                      + esc(sum.zero_yesterday_offices.join(', '))
                      + '. Trigger post-appt review SMS today.</div>';
             }
 
-            if (gmb.cache_note) { ghtml += '<p style="color:#b45309;font-size:11px;margin:8px 0 0 0;">' + esc(gmb.cache_note) + '</p>'; }
+            if (gmb.cache_note) { ghtml += '<p style="color:var(--warn);font-size:12px;margin:8px 0 0 0;">' + esc(gmb.cache_note) + '</p>'; }
             gmbEl.innerHTML = ghtml;
           } catch (err) {
-            gmbEl.innerHTML = '<h3 style="margin:0 0 6px 0;font-size:16px;color:#0f172a;">Google reviews</h3><p style="color:#b02a1e;font-size:12px;margin:0;">Render error: ' + esc(String(err && err.message || err)) + '</p>';
+            gmbEl.innerHTML = '<h3 style="margin:0 0 6px 0;font-size:16px;color:var(--text);">Google reviews</h3><p style="color:var(--danger);font-size:12px;margin:0;">Render error: ' + esc(String(err && err.message || err)) + '</p>';
           }
         } else if (gmbEl) {
-          gmbEl.innerHTML = '<h3 style="margin:0 0 6px 0;font-size:16px;color:#0f172a;">Google reviews</h3><p style="color:#64748b;font-size:13px;margin:0;">No data yet \u2014 next cron run 5am PT.</p>';
+          gmbEl.innerHTML = '<h3 style="margin:0 0 6px 0;font-size:16px;color:var(--text);">Google reviews</h3><p style="color:var(--text-muted);font-size:13px;margin:0;">No data yet \u2014 next cron run 5am PT.</p>';
         }
 
         // ---- ORGANIC ----
         var org = snap.organic_simple;
         var orgEl = document.getElementById('ld-organic');
         if (org && orgEl) {
-          var ohtml = '<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;"><h3 style="margin:0;font-size:16px;">Organic search</h3><span style="font-size:11px;color:var(--muted,#666);">GSC clovedds.com</span></div>';
-          ohtml += '<div style="display:flex;gap:14px;margin-bottom:10px;font-size:13px;flex-wrap:wrap;"><div><div style="color:var(--muted,#666);font-size:11px;">Yesterday clicks</div><div style="font-weight:600;font-size:18px;">'+fmtInt(org.yesterday_clicks)+'</div></div><div><div style="color:var(--muted,#666);font-size:11px;">7d clicks</div><div style="font-weight:600;font-size:18px;">'+fmtInt(org.last_7d_clicks)+'</div></div><div><div style="color:var(--muted,#666);font-size:11px;">30d clicks</div><div style="font-weight:600;font-size:18px;">'+fmtInt(org.last_30d_clicks)+'</div></div></div>';
+          var ohtml = '<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;"><h3 style="margin:0;font-size:16px;">Organic search</h3><span style="font-size:12px;color:var(--text-muted);">GSC clovedds.com</span></div>';
+          ohtml += '<div style="display:flex;gap:14px;margin-bottom:10px;font-size:13px;flex-wrap:wrap;"><div><div style="color:var(--text-muted);font-size:12px;">Yesterday clicks</div><div style="font-weight:600;font-size:18px;">'+fmtInt(org.yesterday_clicks)+'</div></div><div><div style="color:var(--text-muted);font-size:12px;">7d clicks</div><div style="font-weight:600;font-size:18px;">'+fmtInt(org.last_7d_clicks)+'</div></div><div><div style="color:var(--text-muted);font-size:12px;">30d clicks</div><div style="font-weight:600;font-size:18px;">'+fmtInt(org.last_30d_clicks)+'</div></div></div>';
           var topQ = (org.top_queries_7d || []).slice(0, 8);
           if (topQ.length) {
-            ohtml += '<div style="font-size:11px;color:var(--muted,#666);margin-bottom:4px;">Top queries (7d)</div>';
-            ohtml += '<table style="width:100%;border-collapse:collapse;font-size:12px;"><tbody>';
+            ohtml += '<div style="font-size:12px;color:var(--text-muted);margin-bottom:4px;">Top queries (7d)</div>';
+            ohtml += '<table style="width:100%;border-collapse:collapse;font-size:13.5px;"><tbody>';
             topQ.forEach(function(q){
-              ohtml += '<tr style="border-bottom:1px solid var(--border-weak,#f3f3f3);"><td style="padding:3px 4px;">'+esc(q.query)+'</td><td style="padding:3px 4px;text-align:right;">'+fmtInt(q.clicks)+'</td></tr>';
+              ohtml += '<tr style="border-bottom:1px solid var(--border);"><td style="padding:7px 4px;">'+esc(q.query)+'</td><td style="padding:7px 4px;text-align:right;">'+fmtInt(q.clicks)+'</td></tr>';
             });
             ohtml += '</tbody></table>';
           }
           orgEl.innerHTML = ohtml;
         } else if (orgEl) {
-          orgEl.innerHTML = '<h3 style="margin:0 0 6px 0;font-size:16px;">Organic search</h3><p style="color:var(--muted,#666);font-size:13px;margin:0;">No data yet \u2014 next cron run 5am PT.</p>';
+          orgEl.innerHTML = '<h3 style="margin:0 0 6px 0;font-size:16px;">Organic search</h3><p style="color:var(--text-muted);font-size:13px;margin:0;">No data yet \u2014 next cron run 5am PT.</p>';
         }
 
         // ---- B2B OUTBOUND ----
         var b2b = snap.b2b_outbound;
         var b2bEl = document.getElementById('ld-b2b');
         if (b2b && b2bEl) {
-          var bhtml = '<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;"><h3 style="margin:0;font-size:16px;">B2B outbound</h3><span style="font-size:11px;color:var(--muted,#666);">Gmail SENT</span></div>';
-          bhtml += '<div style="display:flex;gap:16px;margin-bottom:10px;font-size:13px;flex-wrap:wrap;"><div><div style="color:var(--muted,#666);font-size:11px;">30d sends</div><div style="font-weight:600;font-size:18px;">'+fmtInt(b2b.verified_sends_last_30d)+'</div></div><div><div style="color:var(--muted,#666);font-size:11px;">Unique prospects</div><div style="font-weight:600;font-size:18px;">'+fmtInt(b2b.unique_prospects_last_30d)+'</div></div></div>';
+          var bhtml = '<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;"><h3 style="margin:0;font-size:16px;">B2B outbound</h3><span style="font-size:12px;color:var(--text-muted);">Gmail SENT</span></div>';
+          bhtml += '<div style="display:flex;gap:16px;margin-bottom:10px;font-size:13px;flex-wrap:wrap;"><div><div style="color:var(--text-muted);font-size:12px;">30d sends</div><div style="font-weight:600;font-size:18px;">'+fmtInt(b2b.verified_sends_last_30d)+'</div></div><div><div style="color:var(--text-muted);font-size:12px;">Unique prospects</div><div style="font-weight:600;font-size:18px;">'+fmtInt(b2b.unique_prospects_last_30d)+'</div></div></div>';
           if (b2b.alarming_pattern) {
             bhtml += '<div style="background:var(--danger-weak,#fdecea);border:1px solid var(--danger,#c0392b);border-radius:6px;padding:8px;font-size:12px;color:var(--danger,#c0392b);"><strong>Issue:</strong> '+esc(b2b.alarming_pattern)+'</div>';
           }
           if (b2b.recommended_actions && b2b.recommended_actions.length) {
-            bhtml += '<div style="font-size:11px;color:var(--muted,#666);margin:10px 0 4px 0;">Next actions</div><ul style="margin:0;padding-left:18px;font-size:12px;">';
+            bhtml += '<div style="font-size:12px;color:var(--text-muted);margin:10px 0 4px 0;">Next actions</div><ul style="margin:0;padding-left:18px;font-size:12px;">';
             b2b.recommended_actions.slice(0,4).forEach(function(a){
               var t = (typeof a === 'string') ? a : (a.action || a.title || JSON.stringify(a));
               bhtml += '<li style="margin-bottom:3px;">'+esc(t)+'</li>';
@@ -9239,7 +9231,7 @@
           }
           b2bEl.innerHTML = bhtml;
         } else if (b2bEl) {
-          b2bEl.innerHTML = '<h3 style="margin:0 0 6px 0;font-size:16px;">B2B outbound</h3><p style="color:var(--muted,#666);font-size:13px;margin:0;">No data yet.</p>';
+          b2bEl.innerHTML = '<h3 style="margin:0 0 6px 0;font-size:16px;">B2B outbound</h3><p style="color:var(--text-muted);font-size:13px;margin:0;">No data yet.</p>';
         }
       }
 
@@ -9264,6 +9256,33 @@
             _safeBoot(null);
           });
       }
+    })();
+
+    // -------- Folding sections: the first three stay open, the rest show their title --------
+    (function () {
+      document.querySelectorAll(".tab-panel").forEach(function (panel) {
+        var n = 0;
+        panel.querySelectorAll(":scope > section:not(#live-daily)").forEach(function (sec) {
+          var h = sec.querySelector("h2");
+          if (!h || sec.hidden) return;
+          var top = h;
+          while (top.parentElement !== sec) top = top.parentElement;
+          // A heading nested deeper than one wrapper can't be folded cleanly.
+          if (top !== h && h.parentElement !== top) return;
+          top.classList.add("fold-keep");
+          h.classList.add("fold-h");
+          var btn = document.createElement("button");
+          btn.type = "button";
+          while (h.firstChild) btn.appendChild(h.firstChild);
+          h.appendChild(btn);
+          var set = function (open) {
+            sec.classList.toggle("folded", !open);
+            btn.setAttribute("aria-expanded", open ? "true" : "false");
+          };
+          set(n++ < 3);
+          btn.addEventListener("click", function () { set(sec.classList.contains("folded")); });
+        });
+      });
     })();
   </script>
 </body>
