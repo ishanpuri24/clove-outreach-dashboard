@@ -1,0 +1,3 @@
+# GitHub Pages publishes only index.html, which sends people to Clove OS.
+# The dashboard needs a sign-in since 2026-12-26, so its data and notes stay off the site.
+exclude: [data, scripts, config, docs, README.md, DEPLOYMENT.md]

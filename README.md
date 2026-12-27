@@ -1,5 +1,7 @@
 # Clove Dental Outreach Dashboard (Public Mirror)
 
+> Since December 26, 2026 the dashboard opens at https://www.clove-os.com/outreach/ with a Clove Dental sign-in. The GitHub Pages site only sends people there, and `_config.yml` keeps the data off it.
+
 A static, mobile-first operations dashboard summarizing the Clove
 Dental patient-acquisition outreach automation. This repository is
 the **public, sanitized mirror** of the dashboard. It is sourced
